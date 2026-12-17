@@ -1,1 +1,7 @@
-# pertemuan-14
+# Pertemuan 14
+
+### Gambar 1
+![Gambar 1](dokumentasi/gambar1.png)
+
+### Gambar 2
+![Gambar 2](dokumentasi/gambar2.png)
